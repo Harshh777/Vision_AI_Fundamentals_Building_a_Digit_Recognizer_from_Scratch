@@ -88,5 +88,3 @@ This project demonstrates how a digit recognition system can be built from the g
 It provides a strong foundation for advancing toward **deep learning-based image classification**, **CNNs**, and **real-world computer vision applications**.
 
 
-## License
-This project is intended for academic and educational use only.
